@@ -3,7 +3,7 @@
 Este projeto utiliza **aprendizado de máquina em Python** para prever o **score de crédito** de clientes com base em informações cadastrais e comportamento financeiro.  
 O objetivo é classificar os clientes em **Boa (Good)**, **Regular (Standard)** ou **Ruim (Poor)**, permitindo tomadas de decisão mais estratégicas por parte das empresas.
 
-O projeto foi desenvolvido como parte do estudo de **Python e Machine Learning**, aplicando conceitos de **pré-processamento de dados, treinamento de modelos e avaliação de desempenho**.
+Este projeto foi desenvolvido durante o curso **Jornada Python** da [Hashtag Treinamentos](https://www.hashtagtreinamentos.com/), como forma de aplicar conceitos de **Python, Machile Learning, pré-processamento de dados, treinamento de modelos e avaliação de desempenho**.
 
 ---
 
